@@ -699,6 +699,19 @@ const ogImageAbsolute = heroImage
   .post-body :global(li) { margin-bottom: 0.4em; }
   .post-body :global(code) { font-family: 'IBM Plex Mono', monospace; font-size: 0.88em; background: rgba(43,37,32,0.07); padding: 0.1em 0.3em; border-radius: 2px; }
   .post-body :global(img) { max-width: 100%; height: auto; border-radius: 3px; margin: 1.5rem 0; display: block; }
+  .post-body :global(table) { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.95rem; line-height: 1.45; }
+  .post-body :global(th), .post-body :global(td) { border: 1px solid rgba(43,37,32,0.18); padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
+  .post-body :global(th) { background: rgba(43,37,32,0.07); font-family: 'IBM Plex Mono', monospace; font-size: 0.75rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink); }
+  .post-body :global(th em), .post-body :global(th strong) { font-style: normal; font-weight: 600; }
+  .post-body :global(tbody tr:nth-child(even)) { background: rgba(43,37,32,0.035); }
+  .post-body :global(th:nth-child(1)), .post-body :global(th:nth-child(2)) { width: 24%; }
+  .post-body :global(td p), .post-body :global(th p) { margin: 0; }
+  @media (max-width: 640px) {
+    .post-body :global(table) { font-size: 0.85rem; line-height: 1.4; }
+    .post-body :global(th), .post-body :global(td) { padding: 0.45rem 0.5rem; }
+    .post-body :global(th) { font-size: 0.65rem; letter-spacing: 0.03em; }
+    .post-body :global(th:nth-child(1)), .post-body :global(th:nth-child(2)) { width: 27%; }
+  }
   .cta-block {
     background: var(--card-bg); border: 1.5px solid var(--border);
     border-left: 4px solid var(--clay); border-radius: 3px;
