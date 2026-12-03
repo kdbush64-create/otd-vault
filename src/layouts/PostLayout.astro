@@ -406,6 +406,8 @@ const ogImageAbsolute = heroImage
     )}    
 <!-- Article Body -->
     <div class="post-body e-content prose"><slot /></div>
+    <!-- Reader feedback line (all channels) -->
+    <p class="reader-feedback">Questions, corrections, or a different take? <a href="/about#contact">Send me a message</a> or reply on X.</p>
     <!-- Dispatch: Call to Action block -->
     {isDispatch && callToAction && callToAction.length > 0 && (
       <div class="cta-block">
@@ -720,6 +722,8 @@ const ogImageAbsolute = heroImage
   .cta-label { font-family: 'IBM Plex Mono', monospace; font-size: 0.68rem; letter-spacing: 0.14em; color: var(--clay); margin: 0 0 0.75rem; text-transform: uppercase; }
   .cta-list { margin: 0; padding-left: 1.4rem; font-family: 'Inter', sans-serif; font-size: 0.98rem; line-height: 1.65; color: var(--ink); }
   .cta-list li { margin-bottom: 0.45em; }
+  .reader-feedback { font-family: 'Inter', sans-serif; font-size: 0.95rem; line-height: 1.6; color: var(--ink-soft); background: var(--card-bg); border-left: 3px solid var(--clay); border-radius: 2px; padding: 0.85rem 1rem; margin: 0 0 2rem; }
+  .reader-feedback a { color: var(--clay); font-weight: 600; text-underline-offset: 3px; }
   .dispatch-signoff {
     font-family: 'IBM Plex Mono', monospace; font-size: 0.72rem; letter-spacing: 0.1em;
     color: rgba(43,37,32,0.45); text-transform: uppercase; text-align: right;
