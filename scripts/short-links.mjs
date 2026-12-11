@@ -69,6 +69,7 @@ for (const [folder, channel] of Object.entries(CHANNELS)) {
         ? `${target}?utm_source=${source}&utm_medium=social&utm_campaign=${slug}`
         : target;
       lines.push(`/${prefix}/${code}  ${dest}  302`);
+      lines.push(`/${prefix}/${code}/  ${dest}  302`); // same link with a trailing slash
     }
   }
 }
