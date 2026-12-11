@@ -1,10 +1,9 @@
 # Substack redirect
 /substack  https://v64otd.substack.com  302
 
-# Branded short links are generated at build time from each article's
-# "Short Link Code" field in Keystatic (scripts/short-links.mjs).
-# They are inserted on the next line. Don't remove it.
-# @short-links (generated at build time from the Short Link Code field)
+# Branded short links (/s/, /x/, /fb/, /bsky/, /th/ + code) come from each article's
+# "Short Link Code" field in Keystatic and are handled by src/lib/shortlinks.ts.
+# Nothing to add here when you publish.
 
 # Hand-made short links from before the Keystatic field existed (keep, they may be in old posts)
 # (v64otd.com/x/..., /fb/..., /bsky/...)
