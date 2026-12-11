@@ -130,7 +130,7 @@ const seriesList = [...seriesMap.values()];
 // For channels other than lifestyle, show all posts in the grid
 const gridPosts = isLifestyle ? standalonePosts : posts;
 ---
-<BaseLayout title={meta.title} description={meta.description}>
+<BaseLayout title={meta.title} description={meta.description} ogImage={heroImage}>
   <!-- Channel Header -->
   <section class={'channel-hero' + (heroImage ? ' has-photo' : '')} style={heroImage ? `--hero-img: url('${heroImage}')` : undefined}>
     <div class="hero-inner">
