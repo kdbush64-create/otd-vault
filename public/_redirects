@@ -1,6 +1,24 @@
 # Substack redirect
 /substack  https://v64otd.substack.com  302
 
+# Branded short links (v64otd.com/x/..., /fb/..., /bsky/...)
+# Each one adds the UTM tags for its platform. Keep these above the /* rules below.
+# Christmas tree bill Dispatch (Dec. 10, 2026)
+/x/xmas-bill  /dispatch/christmas-tree-bill-chopped/?utm_source=x&utm_medium=social&utm_campaign=christmas-tree-bill-chopped  302
+/fb/xmas-bill  /dispatch/christmas-tree-bill-chopped/?utm_source=facebook&utm_medium=social&utm_campaign=christmas-tree-bill-chopped  302
+/bsky/xmas-bill  /dispatch/christmas-tree-bill-chopped/?utm_source=bluesky&utm_medium=social&utm_campaign=christmas-tree-bill-chopped  302
+# My Adrenal Tumor Journey, Chapter 1
+/x/adrenal-1  /ledger/my-adrenal-tumors-journey-chapter-1/?utm_source=x&utm_medium=social&utm_campaign=my-adrenal-tumors-journey-chapter-1  302
+/fb/adrenal-1  /ledger/my-adrenal-tumors-journey-chapter-1/?utm_source=facebook&utm_medium=social&utm_campaign=my-adrenal-tumors-journey-chapter-1  302
+/bsky/adrenal-1  /ledger/my-adrenal-tumors-journey-chapter-1/?utm_source=bluesky&utm_medium=social&utm_campaign=my-adrenal-tumors-journey-chapter-1  302
+
+# Automatic links for every article and review, no edits needed when you publish:
+# v64otd.com/x/dispatch/your-slug  ->  /dispatch/your-slug/ with X tracking tags
+/x/:channel/:slug  /:channel/:slug/?utm_source=x&utm_medium=social&utm_campaign=:slug  302
+/fb/:channel/:slug  /:channel/:slug/?utm_source=facebook&utm_medium=social&utm_campaign=:slug  302
+/bsky/:channel/:slug  /:channel/:slug/?utm_source=bluesky&utm_medium=social&utm_campaign=:slug  302
+/th/:channel/:slug  /:channel/:slug/?utm_source=threads&utm_medium=social&utm_campaign=:slug  302
+
 /lifestyle/the-faction-files-part-3-the-machine/  /ledger/faction-files-part-3-the-machine/  301
 /lifestyle/election-day-parasite-host-two-party-system/  /ledger/faction-files-part-1-the-parasite-and-the-host/  301
 /lifestyle  /ledger  301
