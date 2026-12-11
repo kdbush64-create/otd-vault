@@ -1,7 +1,13 @@
 # Substack redirect
 /substack  https://v64otd.substack.com  302
 
-# Branded short links (v64otd.com/x/..., /fb/..., /bsky/...)
+# Branded short links are generated at build time from each article's
+# "Short Link Code" field in Keystatic (scripts/short-links.mjs).
+# They are inserted on the next line. Don't remove it.
+# @short-links (generated at build time from the Short Link Code field)
+
+# Hand-made short links from before the Keystatic field existed (keep, they may be in old posts)
+# (v64otd.com/x/..., /fb/..., /bsky/...)
 # Each one adds the UTM tags for its platform. Keep these above the /* rules below.
 # Christmas tree bill Dispatch (Dec. 10, 2026)
 /x/xmas-bill  /dispatch/christmas-tree-bill-chopped/?utm_source=x&utm_medium=social&utm_campaign=christmas-tree-bill-chopped  302

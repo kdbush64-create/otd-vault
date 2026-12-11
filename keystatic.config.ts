@@ -47,6 +47,11 @@ const postFields = {
     validation: { isRequired: true, length: { min: 50, max: 160 } },
   }), { min: 50, max: 160 }),
   tags: fields.text({ label: 'Tags', description: 'Space-separated keywords, e.g. texas food bbq' }),
+  shortCode: withCounter(fields.text({
+    label: 'Short Link Code (optional)',
+    description: 'Lowercase words with dashes, e.g. xmas-bill. Creates v64otd.com/s/xmas-bill plus /x/, /fb/, /bsky/ and /th/ versions with tracking tags. Never reuse a code for a different article.',
+    validation: { length: { max: 40 }, pattern: { regex: /^$|^[a-z0-9][a-z0-9-]*$/, message: 'Use lowercase letters, numbers and dashes only (e.g. xmas-bill).' } },
+  }), { max: 40 }),
   gallery: fields.array(
     fields.object({
       image: fields.image({ label: 'Image', directory: 'public/images/posts', publicPath: '/images/posts/' }),
