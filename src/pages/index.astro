@@ -39,6 +39,20 @@ const otherPost = otherReviews[0] ?? null;
   </span>
   <!-- Hero -->
   <section class="dispatch-hero">
+  <!-- NEW YEAR BANNER: remove after Jan 15, 2027 -->
+<img id="ny-banner" class="ny-banner" src="/images/happy-2027-banner.png"
+  alt="Happy 2027 from the Old Texas Dude" hidden />
+<script is:inline>
+  (function () {
+    var now = new Date();
+    var start = new Date('2026-12-30T00:00:00-06:00');
+    var end = new Date('2027-01-16T00:00:00-06:00');
+    if (now >= start && now < end) {
+      document.getElementById('ny-banner').hidden = false;
+    }
+  })();
+</script>
+<!-- END NEW YEAR BANNER -->
     <div class="hero-inner">
       <p class="hero-eyebrow">OLD TEXAS DUDE // INDEPENDENT DISPATCH</p>
       <h1 class="hero-title">The ledger doesn't lie.</h1>
@@ -257,6 +271,20 @@ const otherPost = otherReviews[0] ?? null;
     color: rgba(239,233,220,0.8);
     text-shadow: 0 1px 3px rgba(0,0,0,0.9);
   }
+  /* NEW YEAR BANNER: remove after Jan 27, 2027 */
+.ny-banner {
+  position: absolute;
+  top: 2%;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+@media (max-width: 700px) {
+  .ny-banner { width: 160%; left: -30%; top: 3%; }
+}
+/* END NEW YEAR BANNER */
   .dispatch-hero::before {
     content: '';
     position: absolute;
